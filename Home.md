@@ -1,10 +1,10 @@
-## 👩🏻‍💻 Wordi! 팀 소개 👨🏻‍💻
+## 👩🏻‍💻 tell-me! 백엔드 팀 소개 👨🏻‍💻
 ```
-당신의 완벽한 워홀 디자인🙈 
+나에게 주는 타인의 익명 설문 서비스 📝 
 ```
-### 🙈 Wordi 팀원 🙈 
+### 🙈 tell-me 백엔드 팀원 🙈 
 
-| FE | BE |
+| BE | BE |
 | :--------: | :--------: |
-|[이주영(tTab1204)](https://github.com/tTab1204)|[정수범(Jsim6342)](https://github.com/Jsim6342) |
-|[ENTJ]|[INFJ]|
+|[김태영(youngyoung0)](https://github.com/youngyoung0)|[정수범(Jsim6342)](https://github.com/Jsim6342) |
+|[ISFP]|[INFJ]|
