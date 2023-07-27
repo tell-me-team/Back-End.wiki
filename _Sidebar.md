@@ -33,7 +33,7 @@
 
 ### 📚 Ground Rule
 
-- [Team Rule](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%95-Team-Rule)
+- [Team Rule]()
 
 - [GitHub Rule](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%98%BAGithub-Rule)
 
