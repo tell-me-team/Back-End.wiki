@@ -22,10 +22,12 @@
 
 ### 👨‍💻 Develop
 - [🌐 아키텍처]()
+
 - [🔗 CI/CD]()
+
 - [🔒 Spring Security]()
 
-### 🎅 TIL
+### 👨‍🏫 TIL
 - [🎇 트러블 슈팅]()
 
 
